@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<!-- using ref -->
+<!--     <bean id="emp" class="com.spring.Employee">
+    		<property name="name" value="HemanthKumar"></property>
+    		<property name="id" value="15"></property>
+    		<property name="address" ref="address"></property>
+    </bean>
+    
+    <bean id="address" class="com.spring.Address">
+    		<property name="addressId" value="501"></property>
+    		<property name="streetName" value="AshokNagar"></property>
+    </bean> -->
+    
+  <!-- using autowire byType -->  
+<!--     <bean id="emp" class="com.spring.Employee" autowire="byType">
+    		<property name="name" value="HemanthKumar1"></property>
+    		<property name="id" value="15"></property>
+    </bean>
+    
+    <bean id="address" class="com.spring.Address">
+    		<property name="addressId" value="501"></property>
+    		<property name="streetName" value="AshokNagar"></property>
+    </bean> -->
+    
+    <!-- using autowire byName -->
+    
+<!--      <bean id="emp" class="com.spring.Employee" autowire="byName">
+    		<property name="name" value="HemanthKumar1"></property>
+    		<property name="id" value="15"></property>
+    </bean>
+    
+    <bean id="address" class="com.spring.Address">
+    		<property name="addressId" value="501"></property>
+    		<property name="streetName" value="AshokNagar"></property>
+    </bean> -->
+    
+    <!-- using autowire constructor -->
+     <bean id="emp" class="com.spring.Employee" autowire="constructor">
+    		<constructor-arg index="0" value="HemanthKumarKonakalla"></constructor-arg>
+    		<constructor-arg index="1" value="15"></constructor-arg>
+    </bean>
+    
+    <bean id="address" class="com.spring.Address">
+    		<constructor-arg value="601"></constructor-arg>
+    		<constructor-arg value="AshokNagar"></constructor-arg>
+    </bean>
+
+</beans>
